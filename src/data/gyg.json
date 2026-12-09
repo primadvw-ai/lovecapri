@@ -1,0 +1,97 @@
+{
+ "_note": "Spazio In evidenza in collaborazione con GetYourGuide (affiliazione). Prezzi non indicati: si vedono su GetYourGuide.",
+ "partnerId": "WYIJT6O",
+ "pricesChecked": null,
+ "themes": [
+  {
+   "q": "Capri",
+   "img": "/img/gyg-capri.jpg",
+   "cat": "barca",
+   "place": "Capri",
+   "t": {
+    "it": "Capri, tour e attività",
+    "de": "Capri, Touren und Aktivitäten",
+    "en": "Capri, tours and activities"
+   },
+   "s": {
+    "it": "Giro dell'isola, Grotta Azzurra e Faraglioni",
+    "de": "Inselrundfahrt, Blaue Grotte und Faraglioni",
+    "en": "Island tour, Blue Grotto and Faraglioni"
+   },
+   "dur": {
+    "it": "1-8 ore",
+    "de": "1-8 Stunden",
+    "en": "1-8 hours"
+   }
+  },
+  {
+   "q": "Amalfi Coast",
+   "img": "/img/gyg-positano.jpg",
+   "cat": "barca",
+   "place": "Positano",
+   "t": {
+    "it": "Positano e la Costiera Amalfitana",
+    "de": "Positano und die Amalfiküste",
+    "en": "Positano and the Amalfi Coast"
+   },
+   "s": {
+    "it": "In barca da Capri o in giornata",
+    "de": "Mit dem Boot ab Capri oder als Tagesausflug",
+    "en": "By boat from Capri or as a day trip"
+   },
+   "dur": {
+    "it": "1 giorno",
+    "de": "1 Tag",
+    "en": "1 day"
+   }
+  },
+  {
+   "q": "Pompeii",
+   "img": "/img/gyg-pompei.jpg",
+   "cat": "cultura",
+   "place": "Pompei",
+   "t": {
+    "it": "Pompei ed Ercolano",
+    "de": "Pompeji und Herculaneum",
+    "en": "Pompeii and Herculaneum"
+   },
+   "s": {
+    "it": "Visite guidate e biglietti",
+    "de": "Führungen und Tickets",
+    "en": "Guided tours and tickets"
+   },
+   "dur": {
+    "it": "3-8 ore",
+    "de": "3-8 Stunden",
+    "en": "3-8 hours"
+   }
+  },
+  {
+   "q": "Naples",
+   "img": "/img/gyg-napoli.jpg",
+   "cat": "cultura",
+   "place": "Napoli",
+   "t": {
+    "it": "Napoli e il Vesuvio",
+    "de": "Neapel und der Vesuv",
+    "en": "Naples and Vesuvius"
+   },
+   "s": {
+    "it": "Centro storico, sotterranei e street food",
+    "de": "Altstadt, Unterwelt und Streetfood",
+    "en": "Old town, underground and street food"
+   },
+   "dur": {
+    "it": "2-8 ore",
+    "de": "2-8 Stunden",
+    "en": "2-8 hours"
+   }
+  }
+ ],
+ "places": {
+  "capri": "Capri",
+  "anacapri": "Anacapri",
+  "marina-grande": "Marina Grande",
+  "marina-piccola-faraglioni": "Marina Piccola"
+ }
+}

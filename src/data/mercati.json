@@ -1,0 +1,54 @@
+{
+ "_note": "Mercatini di Natale da capri.com (programma Incanto di Natale 2026), raccolti il 9 dicembre 2026. Mercati settimanali da verificare con i Comuni di Capri e Anacapri.",
+ "updated": "2026-12-09",
+ "page": {
+  "brand": "Lovecapri",
+  "email": "info@lovecapri.eu",
+  "title": {
+   "it": "Mercati sull'isola.",
+   "de": "Märkte auf der Insel.",
+   "en": "Markets on the island."
+  },
+  "intro": {
+   "it": "I mercatini di Natale in Piazzetta a Capri e in Piazza Diaz ad Anacapri.",
+   "de": "Die Weihnachtsmärkte auf der Piazzetta in Capri und der Piazza Diaz in Anacapri.",
+   "en": "The Christmas markets on the Piazzetta in Capri and Piazza Diaz in Anacapri."
+  },
+  "weeklyLater": {
+   "it": "I mercati settimanali di Capri e Anacapri arrivano qui a breve, verificati con i Comuni.",
+   "de": "Die Wochenmärkte von Capri und Anacapri folgen in Kürze, geprüft bei den Gemeinden.",
+   "en": "Weekly markets in Capri and Anacapri are coming here soon, checked with the town councils."
+  }
+ },
+ "christmas": [
+  {
+   "name": "Mercatini di Natale in Piazzetta",
+   "town": "Capri",
+   "where": "Piazza Umberto I",
+   "sponda": "capri",
+   "from": "2026-12-04",
+   "to": "2026-12-18",
+   "text": {
+    "it": "Le casette di Natale nella Piazzetta, sotto le luminarie accese il 6 dicembre, dentro il programma Incanto di Natale del Comune di Capri.",
+    "de": "Weihnachtsbuden auf der Piazzetta unter den Lichtern, die am 6. Dezember eingeschaltet wurden, im Programm Incanto di Natale der Gemeinde Capri.",
+    "en": "Christmas stalls in the Piazzetta under the lights switched on on 6 December, part of the Town of Capri’s Incanto di Natale programme."
+   },
+   "url": "https://www.capri.com/en/e/christmas-new-years-eve-capri"
+  },
+  {
+   "name": "Mercatini di Natale ad Anacapri",
+   "town": "Anacapri",
+   "where": "Piazza Armando Diaz",
+   "sponda": "anacapri",
+   "from": "2026-12-04",
+   "to": "2026-12-18",
+   "text": {
+    "it": "Bancarelle di Natale nella piazza di Anacapri, a due passi dalla seggiovia del Monte Solaro.",
+    "de": "Weihnachtsstände auf dem Platz von Anacapri, gleich neben dem Sessellift zum Monte Solaro.",
+    "en": "Christmas stalls on the square in Anacapri, a short walk from the Monte Solaro chairlift."
+   },
+   "url": "https://www.capri.com/en/e/christmas-new-years-eve-capri"
+  }
+ ],
+ "markets": []
+}

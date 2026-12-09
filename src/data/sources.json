@@ -1,0 +1,180 @@
+{
+ "_note": "Fonti lette da scripts/aggregate.mjs. type: rss | jsonld | manual | openmeteo.",
+ "news": [
+  {
+   "id": "gnews",
+   "name": "Google News",
+   "type": "rss",
+   "gnews": true,
+   "filter": true,
+   "url": "https://news.google.com/rss/search?q=%22isola%20di%20Capri%22%20OR%20%22Anacapri%22%20OR%20%22Capri%22%20when%3A7d&hl=it&gl=IT&ceid=IT:it"
+  }
+ ],
+ "events": [
+  {
+   "id": "redazione",
+   "name": "Redazione Lovecapri",
+   "type": "manual",
+   "items": [
+    {
+     "title": "Mercatini di Natale in Piazzetta",
+     "category": "mercato",
+     "start": "2026-12-04",
+     "end": "2026-12-18",
+     "town": "Capri",
+     "place": "Piazza Umberto I",
+     "sponda": "capri",
+     "url": "https://www.capri.com/en/e/christmas-new-years-eve-capri",
+     "sourceName": "Capri.com"
+    },
+    {
+     "title": "Mercatini di Natale ad Anacapri",
+     "category": "mercato",
+     "start": "2026-12-04",
+     "end": "2026-12-18",
+     "town": "Anacapri",
+     "place": "Piazza Armando Diaz",
+     "sponda": "anacapri",
+     "url": "https://www.capri.com/en/e/christmas-new-years-eve-capri",
+     "sourceName": "Capri.com"
+    },
+    {
+     "title": "Concerto di Natale del Coro Polifonico Isola di Capri",
+     "category": "cultura",
+     "start": "2026-12-13",
+     "end": "2026-12-13",
+     "town": "Anacapri",
+     "place": "Chiesa di San Michele",
+     "sponda": "anacapri",
+     "url": "https://www.capri.com/en/e/christmas-new-years-eve-capri",
+     "sourceName": "Capri.com"
+    },
+    {
+     "title": "Marina in Christmas",
+     "category": "famiglie",
+     "start": "2026-12-19",
+     "end": "2026-12-19",
+     "town": "Capri",
+     "place": "Marina Grande",
+     "sponda": "capri",
+     "url": "https://www.capri.com/en/e/christmas-new-years-eve-capri",
+     "sourceName": "Capri.com"
+    },
+    {
+     "title": "Villaggio di Babbo Natale",
+     "category": "famiglie",
+     "start": "2026-12-19",
+     "end": "2026-12-19",
+     "town": "Anacapri",
+     "place": "Parco giochi Paradiso",
+     "sponda": "anacapri",
+     "url": "https://www.capri.com/en/e/christmas-new-years-eve-capri",
+     "sourceName": "Capri.com"
+    },
+    {
+     "title": "Duo Chaminade in concerto",
+     "category": "cultura",
+     "start": "2026-12-22",
+     "end": "2026-12-22",
+     "town": "Capri",
+     "place": "Certosa di San Giacomo",
+     "sponda": "capri",
+     "url": "https://www.capri.com/en/e/christmas-new-years-eve-capri",
+     "sourceName": "Capri.com"
+    },
+    {
+     "title": "Capri in the World: Alberto Laurenti e I Rumba de Mar",
+     "category": "cultura",
+     "start": "2026-12-27",
+     "end": "2026-12-27",
+     "town": "Capri",
+     "place": "Piazzetta",
+     "sponda": "capri",
+     "url": "https://www.capri.com/en/e/christmas-new-years-eve-capri",
+     "sourceName": "Capri.com"
+    },
+    {
+     "title": "Peppe Iodice in Piazzetta",
+     "category": "cultura",
+     "start": "2026-12-28",
+     "end": "2026-12-28",
+     "town": "Capri",
+     "place": "Piazzetta",
+     "sponda": "capri",
+     "url": "https://www.capri.com/en/e/christmas-new-years-eve-capri",
+     "sourceName": "Capri.com"
+    },
+    {
+     "title": "Anacapri Music Festival",
+     "category": "cultura",
+     "start": "2026-12-29",
+     "end": "2026-12-29",
+     "town": "Anacapri",
+     "place": "Piazza Cerio",
+     "sponda": "anacapri",
+     "url": "https://www.capri.com/en/e/christmas-new-years-eve-capri",
+     "sourceName": "Capri.com"
+    },
+    {
+     "title": "Matia Bazar in concerto",
+     "category": "cultura",
+     "start": "2026-12-30",
+     "end": "2026-12-30",
+     "town": "Capri",
+     "place": "Piazzetta",
+     "sponda": "capri",
+     "url": "https://www.capri.com/en/e/christmas-new-years-eve-capri",
+     "sourceName": "Capri.com"
+    },
+    {
+     "title": "Capodanno in Piazzetta",
+     "category": "cultura",
+     "start": "2026-12-31",
+     "end": "2026-12-31",
+     "town": "Capri",
+     "place": "Piazzetta",
+     "sponda": "capri",
+     "url": "https://www.capri.com/en/e/christmas-new-years-eve-capri",
+     "sourceName": "Capri.com"
+    },
+    {
+     "title": "Tombolata della Befana",
+     "category": "famiglie",
+     "start": "2027-01-06",
+     "end": "2027-01-06",
+     "town": "Anacapri",
+     "place": "Palestra comunale",
+     "sponda": "anacapri",
+     "url": "https://www.capri.com/en/e/christmas-new-years-eve-capri",
+     "sourceName": "Capri.com"
+    }
+   ]
+  },
+  {
+   "id": "eventiesagre-na",
+   "name": "Eventi e Sagre",
+   "type": "jsonld",
+   "url": [
+    "https://www.eventiesagre.it/cerca/Eventi/sez/mesi/Campania/NA/cit/rilib",
+    "https://www.eventiesagre.it/cerca/Mercatini/sez/mesi/Campania/NA/cit/rilib"
+   ],
+   "follow": "https://www\\.eventiesagre\\.it/Eventi_[A-Za-z+]+/\\d{5,}_[^\"\\s]+\\.html",
+   "lakeOnly": true,
+   "max": 80
+  }
+ ],
+ "weather": [
+  {
+   "id": "capri",
+   "name": "Capri",
+   "lat": 40.5507,
+   "lon": 14.2426
+  },
+  {
+   "id": "anacapri",
+   "name": "Anacapri",
+   "lat": 40.556,
+   "lon": 14.214
+  }
+ ]
+}
