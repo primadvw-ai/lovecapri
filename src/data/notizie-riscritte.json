@@ -1,3 +1,124 @@
 {
- "items": []
+ "items": [
+  {
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFFGQzB3YkdPNzdxYURMeVR3RUQwNGpkSjZZRGRWV0hPeDBhbzI0ZTBzSmpfMW1SNWcwZ182OU5BajdpNEsxZlBaYi1QMXZNSV82S3FzQ0dsU3ZIRmpFVzNqVG5abXpndThDNTBNRzF5cjQtMmxBM1FTa3hZcGNTTWN5R1pya05peVZDNXJOam1lX1RXSy1aejBLQjVKWlRKenBKVVI1VXRjalRNMmc?oc=5",
+   "title": "È solo l’inizio, spiegazione del finale: chi è davvero Duke e cosa succede a Villa Capri?",
+   "day": "2026-12-10",
+   "skipped": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSnJrS2Mxc0JyOTVGYURGMnJ5dV9za0I0cVhreGVqTXpqbGM2UERBb3EzOTVfN3ZWYUxEZnF3dWNpRWdwM3YxdDBZYU90VThXT2daQnNNMktCWS1ybmdfY29Sb3ZLME91eC0wa09WM0EtVjZvZ1Fna3BvVklOYlF0STBRaGc5bnoyYWVtN2E1WGFGUjBLTFZ6Mmp4VExTSWE4SlA2RmFfUWlHMjU0?oc=5",
+   "title": "SportMediaset: Allegri \"vede\" Capri: per ora resiste Video",
+   "day": "2026-12-10",
+   "skipped": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSVFDUVhWbngwTVFTQlN4Nmk2UWdCVkpvTDk4VHhRdmlDdHRqNHBfM01iZW85X3VHV0RsYk1XcXNBNHg4VzVKZmhJb0s4X2V4OVI1OFR2ODk1Y3dJb1RQV2NNczc2bnFPZEx4azBYOUlfdnZxWUQxNmlyVEVuS2RfS2VvdnJzV2lORWZCQVM1UXlIMzhHd1lMdjF3MkRKNjBIUTZDTDlvUmMyMUJreU50U2ZleGJicDVja3NBZG1zQmFMNUgzMVd3?oc=5",
+   "title": "Rocca di Capri Leone – Un “Dolce Natale” con l’accensione dell’albero e il concorso del panettone",
+   "day": "2026-12-10",
+   "skipped": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYTl2Ymx6YjNBWW42X1ByX3oxUnlzbzkxQlFnaFE4VG56VEFka0oyVEZaRXZQUF9RaEt0MUJ1cFVzQVhOUFVqd0ROT0kwVjRPanB1S0kzeFJETkpZMTVIOVNnbGxIOFU4UHZ2bDRTb1BMOUxBZmtfV0F1a3pZSDVMYnhnV3JfVFFJWUFQaG9OYmNwbjBNa0VjRFlUWjVTMlpIb0pmd2dZQ3dKZlRQVlE2NkFWaUo?oc=5",
+   "title": "RUNNING | Top Runners Castelli Romani, cinque podi di categoria tra Artena e Capri",
+   "day": "2026-12-10",
+   "skipped": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSXZiQzdDMktYNzlHcTFJN3BYWDNuLWo3NXhJQV9wa0xWZEwtSGQ4dUZtVXZmazRCeFVwUzBrN2JXanBlME5Ca2lsZ2JNVzNLWmxxcDhxUE9DMzdDSDFhMFdadi12VlYwSTdnUk04TjhVZFlNYTJ6S2NNcm1zWlJCakhRa2FmYnJ5OXhfdnV4aV9vQm10R0lTYnQ2SWp1MWM?oc=5",
+   "title": "Capri – V Memorial Vespoli, Turco e Palomba i più forti sull’Isola Azzurra",
+   "day": "2026-12-10",
+   "skipped": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE85VW9VWnZsN2lFTzBSNWtKTnJoNThiYWJzZUUtMmF6czlxaXNGQ2ZrdTJITVVsMWYwTHJCWVVUZnNWYnY5c3dLNlRxSW14ZHIxSXlBMERYeWdjQlp5SlRLZ0dqcDJIU3Q3elNWakttSHU?oc=5",
+   "title": "Tiberio pioniere di cultura a Capri",
+   "day": "2026-12-10",
+   "skipped": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZkd3YkI4SUVNYjFTMEl2bWExNFY3V1MxVW5JbWdESFdGOUhVVGZqZXdUSy14WC1Xc0dEYnhvTC1BNXJUM2I3M3Z5WTNKTXFodm4xVmZFZnlsRmx4UzNVOFk0SFFyaGl3czNqTVNOa0ZseW1YRTJEbXJQd0QyaWhZcXlqNGJ0TEdqUFBrdjVzTlhTb3J1eGkwcE1lTFB4R03SAZwBQVVfeXFMT05tdEJIbE9GQXlxMnR0a0dsOG1vQl96QlNva2wzUGY0ZXJHa3A0Tmpvb01Qb3ZTVVd5cUUyQjdmUEZkZVZaSDBHRGV4UTFaelV4SE9qeGRYR3E3TjJCZ0tYS0YzVjFhakctc2VTamx1TG1QVkpGY3JzQ0ZveWpLemowN2RSMDc2cGJpX2hqZU5VbXdFT1Q3TlhlZWJk?oc=5",
+   "title": "Napoli, Allegri tra vittoria e futuro in bilico: «Vedo Capri, speriamo che domani non sia nuvoloso»",
+   "day": "2026-12-10",
+   "skipped": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSm9BWG1fMXI4SVpvQXgwazRndWxiYjdVYTFhVkV4RXZhNnc4ek96TE9scVprcWwycUFBM3FEZnJ3VTRCeU41Q202cnRKSFBRMDBOUTA2T0V1NHdzckYta2I2Z3c0WG5kUnhWRm56R1BJcW81MHVESWpva2VUZ0hMRWVXcW9yblFIbUxhN0VPeVlBbHpiVk5FOGJBcVpfaUdZb3hJMTZDQzFxLXVBTzlXalZmN195V0pvNi1BNjVSQ3hOQlJteDRHS2J0R3kzZ29O?oc=5",
+   "title": "Allegri sul suo futuro | Stamattina si vedeva anche Capri speriamo che domani non sia nuvoloso",
+   "day": "2026-12-10",
+   "skipped": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUzhnLWMyQWJVNXAyeXlrSUhxeEx3ejlvTVNoanJpcUhBU18tc0o4V0xGTExQY1FycE1ELUxYR2FMcVRLYVZJRUN2SnJOSm9BNkhrbWNaNTRRRU1jYlV4U0ZURXh0b3hBZVpvYVIxT2RVTGt2VDl3dDhpb0JLUk8zbVJSWExCU0RyazhnSFN3NkF2TXZF?oc=5",
+   "title": "Capri accende il Natale: 25 anni di amicizia con la Val di Sole",
+   "day": "2026-12-10",
+   "skipped": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcERXaHRSUGU1T0pTV1BjUzRaT2FwbklIQS1IUHBIaURLNDVtNzRicjN6Zk54VEpjTW1rWjVYVi1lNmFuUVc0clRyR19rdlhCeVIyR3JLV3N6UUozN0RKUkJueEpDYnNMSnVFMjQ5cEhrZHVlZHd2OHMxTjN5THZiQVlEVmp4UjExcEhfLVpWRkE2Tm9mbGJEclFlbWhmeTlMWW02ZVFKWFMyWVNxekNmZS1FUW5wdFFoN29EaGE1cEFMSnVp?oc=5",
+   "title": "La fatica non lo ferma: il marsicano Stefano Tesone conquista il podio di categoria alla Capri-Anacapri",
+   "day": "2026-12-10",
+   "skipped": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORk9hY0psYkJQMmVtcmo2MlBEQmRlalE0ZWZHcHpoZWNpSTNzZ29YSXpPYUl3WTcyak5UMENkTFJURDcxa1NMUUpHMW45UlF0bS1aMTJHMElJUm54ZE0ya2pHQ2RvY3lOcS1DdjdDaUtUbmNtOGVFUDYxZFZEVUR2X05RTWtiU1AxMlVrS3VkLXd1V2Z2MTl6VXVzZkdEYzJoWkRtQld3TkpISkhzS1R3SE1MU3RYYnpsTm92T3pKZXZCVXM0QXNEUWRfaDl0MFN1Unc?oc=5",
+   "title": "WhatsApp Image 2026-12-08 at 16.27.05",
+   "day": "2026-12-10",
+   "skipped": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNOTV1cTNWeHlqdDMwajM5S0VhSUJBRnVfTnJvVGEyX0NsUHVkT3pIc0VEOWJwdTRqLUFCU19MQ2tsUFdRRG9pRXFwc3NCQ2NIMlp2UkN1NXE4NjRVWTM1NzdUbFpYUVo0M1MxaVM4QWpXYWQtT2JXWVJzaHc2dHlfSWY5V0pBX2VtNmFRMFZ0Nm82VzVFQlJGaW9pVkJsY0MzbjVtNVdQenM1UHhOSkN2SnY4aEdmNVlCdFgwU29LVXFtbUtLMEVHbmhlX2F1YndMd0xrUXNzdzRROVY0NE4xWmhaUGxWZzBIc0lpMmJTbkFORExaWGVJb3Q1ay1YNWFzM3Rn?oc=5",
+   "title": "A RONCATO E D’AMBROSI L’HALLELUJAHFF ART & INCLUSION AWARD. L’8 dicembre a Castel Gandolfo premio a «Il principe della follia», film del Teatro Patologico",
+   "day": "2026-12-10",
+   "skipped": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBPRWFkYWlGLUVqTHBEZ3BTU1RTNkt1SVVFMWdGazRScUZQZWFGRFhQUlhPYlZMWnBBNTA0dm14NVpVNW9CU3lhYUw1bnN3S0NaY0NTMy1qQ0d1M0lNYTEzTVNHSWJuWGtKVW90X24zM3ZPZw?oc=5",
+   "title": "TGR: Capri si prepara al Natale (Video)",
+   "day": "2026-12-10",
+   "skipped": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOY3FCUGhaNFZCdmxtenpsbWlsVFFVUmU5UDFRQXZZTkNTeG9mRkpBdzZrbG94MlVRck5LM3RzMEk1c0J5X3kyc3RVVnMycnhsaUhxbU55Q3hleHZkUkh5dS1VemlzT3U1TzY3VWRySlBRbUZvVzJFcWFRLWZXUDVlQkN0eUxFWnhzTkhlRS1OSEZFMEtvZVlndUpmYw?oc=5",
+   "title": "Città di Capri: Partito il progetto di sostegno educativo temporaneo",
+   "day": "2026-12-10",
+   "skipped": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ3I1S05hWXNtdTNWYmZkVWluVjZ5T2RNT2NmRnRILUpDXzRDLWlJNE1lTFRRX3RiZWZpVkUzWG5mMVJuZXJBTURzYW80bzVqNUdDVXBEWjdwN3BsSnN4TGcxckYwUFgtWmFiR2liaGZaY0FjWEgxOEpsaXFZNWpvNVRlYlh6NXJpdU5ZTU9yM0tOU3RaWUlV?oc=5",
+   "title": "A Capri spazio di aggregazione per i giovani alla sala congressi",
+   "day": "2026-12-10",
+   "skipped": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYXlPYmpDZkRGa2xaX3hvMWU4cHY3REdyUGFRdVk0UG1BRGNjcWtjYTc0WFJFSVRKOVdmTmwwWU1lSzdQMEdxdWVhdWwwVndZVHVZQW5lWFlMOEFsNGM4NlhYem1xc01wd09WN3MzYUJ3TFhrcmQ0bHlaVWptMHVyMVFiYXhNVExrc1IxZjYtODNPNlhqRFI2ZGpZclVmMWwzUFFtWEd3NTVhM1QzRzRvNm5wckQtYVJiU1pN0gHAAUFVX3lxTFA2QUdkNzVPSkpmeHZ4clFmNW9PeTlXejRPTDF1UnZaN1Nsc18zemRHS1FaSU5nZHFRRjBvWS0xbG9HZlJtTDNVYWRpMWd1LTcyYkdxa1g2LU9fcGx0akdxSl9tbHV3RjhKMUo3b1k0a210UDBPUU5LeXpLMjhRcWRKVkQxcG9MeWJ4TTZ5N2MtcWEtejhCZjhVSkdjWGVySHRiRHRkR2t4eE94cHlXd29KOWNTb09NdXhtWUR2NjBCYQ?oc=5",
+   "title": "Dopo Capri, Jumeirah sbarca sul lago di Como: 40 suite a Torno dalla primavera 2027",
+   "day": "2026-12-10",
+   "skipped": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdXd3dnBQZnAzbkcxT1ltU1lEVnVlVTJ3cW00RWZvb3N1MktBNjJNaFQtZUZlUm4xUkxob1JJdzYtc2ppUlRDRkNsVmNSMjFHNE10OWE2aHNRQjdhNm9iOXNMaDlxc083aHRyMmxkbm5Fd0R4aHAtQmtvX3B2WndXQ0xnR2Y0Z1lUc3lCaDZIQXFmVmRCM2REMUpxQ0ZjbXhwbUEtZGE2dlNCeGJPcUJlYmtURGw5VnVlX1RrTVYzZUlrcllQeU9Z0gGzAUFVX3lxTE1BaGMzN1hpZUxRcUp2ZGw2bnFHSjN4Y0NJbVN3cnE1eVppVXg3d2JZWDEyb1JtdDFoRjVHSlNadXdhNWhoYThYX182bl9qRHpxMnlMR1pzdkpSbTQyZXFtTXp0dGl5U2pBVGNkenZUUV9XUnFTek5KV0ZydzRMZnctODFkbXVjWHJNVWUtLXRHN3NQaU1qcnUwbVU2T3J3VXJhVGJoVmRENWZ2MDBDSncyM2Zn?oc=5",
+   "title": "Capri, la magia del Natale: «La Piazzetta si illumina tra sapori e tradizioni». Oltre in mille i cittadini alla festa",
+   "day": "2026-12-10",
+   "slug": "natale-a-capri-la-piazzetta-si-accende-e-richiama-oltre-mille-persone"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUnVMOW1FdS1iWm5WMkQxN21nSlp1MjBpYkNVQ0IySXNhVnpfR3F5ekduS2ZqczdUWE9KeE1hV2lhbzZHSENhNTRialA2c0M2V29TWFI2SGl1Y1lFOWdHZFFRNmp1a0VFQmVBZjNxZ0FHUlBqOHFhZm9iTE9YOEJNSk9WeVVYYkxFV3BOVg?oc=5",
+   "title": "Neve, luminarie e sapori trentini: la Val di Sole porta il Natale a Capri",
+   "day": "2026-12-10",
+   "slug": "il-natale-di-capri-parla-anche-trentino-arriva-la-val-di-sole"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMkNVM0stZkF0RlNWX2xmQ2RVZU5iWndxN2VWbUN4VmxjSWZrdnBfd3lEVG9GTkpXNGEwVG9GanF0cEN6U0JWN0FTWXFpQUIwa1lVZ2lnZXdDMXBpanF4cHE4VG1kQVlGdUd1WmNfUXV6OWtJbVRwbU9CZGM5aG9XQlhzUXVEcnBXeXJ4ZWNEMnlLUQ?oc=5",
+   "title": "Alla chiesa evangelica luterana il concerto del Duo Cuerda y Aliento",
+   "day": "2026-12-10",
+   "slug": "capri-musica-da-camera-nella-chiesa-luterana-con-il-duo-cuerda-y-alien"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUDBqN2dVUWpxQm44SEZQSEtaVl9iOHU4X1JqbThIMWJRRndwTmZSM3JjUk81LTN5YTRCSXdMeF9SbThJNHNUY0UzS2NhRVFYcVVmdzZxcUxLMUwtekxXelZENFBKRWRRVktGUzRWTS1fX3k1TFpDUVJteW1qUlM1V3Jha281eEFCMjBib2R1c1VRV1ZLV3licFJXbk5rWVpCbXVKaXJab09nZ2E0TDNjLXdoWkVmZ0cxQk52VzRaTUU0Q1k?oc=5",
+   "title": "Centro Cerio: «Occidente» recital musico-letterario di e con Riccardo Pecoraro - 12 dicembre ore 17.30",
+   "day": "2026-12-10",
+   "slug": "al-centro-cerio-un-pomeriggio-di-musica-e-parole-con-riccardo-pecoraro"
+  }
+ ]
 }
