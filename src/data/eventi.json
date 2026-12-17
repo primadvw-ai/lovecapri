@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T05:47:14.179Z",
+ "updated": "2026-12-17T15:03:30.832Z",
  "events": [
   {
    "id": "mercatini-di-natale-ad-anacapri-2026-12-04",
@@ -28,6 +28,19 @@
    "source": "redazione"
   },
   {
+   "id": "serata-danzante-over-60-2026-12-17",
+   "category": "cultura",
+   "title": "Serata danzante Over 60",
+   "start": "2026-12-17",
+   "end": "2026-12-17",
+   "town": "Anacapri",
+   "place": "Pergotenda Parco Giochi Paradiso, ore 20.30",
+   "sponda": "anacapri",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaGhZT3JDSEJNOTY0ckppaEg3NHg4R3R1dHppVTJ5NFBqeDFEQzZSRHRucHBWRUVsNWZsMkpqZnZXOVdqUE5uYjJpMmxVQzdGVnh3UmNySjN4MVpyTHFHb3BYM2kydDc0anY5UGdwWmtVNzB4UUNyLXJESGRSRzY3U1dZaEUzeTNIQnVtcWltQU4xb2daM1JhZHZJT0Jxd1lfSzExMmp2TWJqVU9NRHZrS3BYdm5rZw?oc=5",
+   "source": "notizie",
+   "sourceName": "Capri Press"
+  },
+  {
    "id": "marina-in-christmas-2026-12-19",
    "category": "famiglie",
    "title": "Marina in Christmas",
@@ -52,6 +65,19 @@
    "url": "https://www.capri.com/en/e/christmas-new-years-eve-capri",
    "sourceName": "Capri.com",
    "source": "redazione"
+  },
+  {
+   "id": "conversazioni-d-inverno-presenze-tiberiane-2026-12-20",
+   "category": "altro",
+   "title": "Conversazioni d'inverno: Presenze tiberiane",
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "town": "Capri",
+   "place": "Centro Cerio, ore 10.30",
+   "sponda": "capri",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTVVmSHdpejd6RmZpWkNtUUstckIyTXM1X2t1RzVTSzZRSU11ek5KWTVxNnU5VFlQSE9ER0VrSnJmSWFhV2tvc2xIR3VWZ2FJa1BuVEJfazZuaVNDNEhlbHpUTnhIdGVFUEV4LV8yUUN5YXYzYmYzTUZyU3AwUUZURW5KMlB1bEhjZHJucjZsQjcwNnVYQ0NORkd4elFrLWxobl80ejAwVQ?oc=5",
+   "source": "notizie",
+   "sourceName": "Capri Press"
   },
   {
    "id": "duo-chaminade-in-concerto-2026-12-22",
