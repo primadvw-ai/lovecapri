@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T05:05:35.944Z",
+ "updated": "2026-12-19T14:07:10.075Z",
  "events": [
   {
    "id": "marina-in-christmas-2026-12-19",
@@ -13,6 +13,19 @@
    "url": "https://www.capri.com/en/e/christmas-new-years-eve-capri",
    "sourceName": "Capri.com",
    "source": "redazione"
+  },
+  {
+   "id": "mostra-antologica-felice-giordano-1880-1964-2026-12-19",
+   "category": "cultura",
+   "title": "Mostra antologica Felice Giordano (1880-1964)",
+   "start": "2026-12-19",
+   "end": "2027-01-18",
+   "town": "Capri",
+   "place": "Fondazione Serena Messanelli Zweig",
+   "sponda": "capri",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSS1PYUtGa2RaR1RvNHAxcVhsdkJBeEp6MjV5T2xGY2UyNW5zYWtUeUtiMlJ2aWRGdkhYbERwSkFMQW9DNkxENEw2MkpYeW5vc0F6c1p4YkRMZUctUFh5YVJIWTJHZEVDWjl6U3R2akdzaUxJOHBhYXFidEczazRmZjNpa1JGQlNMd0FQTjdrcGFwdHRELXhPR2lLbVVCS1pnMWFjdGI0VkNxZVhVQkhIeXd6MnVSeDNPMW10djJpSnE4RmVxRlR2bHZ5Z1EzUl9POFJCMUo3MFhqakJj?oc=5",
+   "source": "notizie",
+   "sourceName": "Capri Press"
   },
   {
    "id": "villaggio-di-babbo-natale-2026-12-19",
@@ -52,6 +65,19 @@
    "url": "https://www.capri.com/en/e/christmas-new-years-eve-capri",
    "sourceName": "Capri.com",
    "source": "redazione"
+  },
+  {
+   "id": "inaugurazione-del-presepe-a-santa-teresa-2026-12-23",
+   "category": "cultura",
+   "title": "Inaugurazione del Presepe a Santa Teresa",
+   "start": "2026-12-23",
+   "end": "2026-12-23",
+   "town": "Capri",
+   "place": "Santa Teresa, ore 18:00",
+   "sponda": "capri",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYW81dDUxUXlON2M4UUFlMnI1eHloNzNfUTFLclpoVlZ3MWpPZDNUZWpWOUpRazBINDJDNWJGVWdzY1prR0ktVDJpa0x3Z3JTcWJVY2gtWWRCVm5Cckl2R2ZyTW9fb3BfSTA0WWVxWnhoeEsyX0J4WlFJUnVoSHFfSkRZOUlDRHFwc251UDlWRlIzaXVGaGdCSS1IbERYUE1LYU9N?oc=5",
+   "source": "notizie",
+   "sourceName": "Capri Press"
   },
   {
    "id": "capri-in-the-world-alberto-laurenti-e-i-rumba-de-mar-2026-12-27",
