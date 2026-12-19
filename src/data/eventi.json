@@ -1,32 +1,6 @@
 {
- "updated": "2026-12-18T20:30:23.512Z",
+ "updated": "2026-12-19T05:05:35.944Z",
  "events": [
-  {
-   "id": "mercatini-di-natale-ad-anacapri-2026-12-04",
-   "category": "mercato",
-   "title": "Mercatini di Natale ad Anacapri",
-   "start": "2026-12-04",
-   "end": "2026-12-18",
-   "town": "Anacapri",
-   "place": "Piazza Armando Diaz",
-   "sponda": "anacapri",
-   "url": "https://www.capri.com/en/e/christmas-new-years-eve-capri",
-   "sourceName": "Capri.com",
-   "source": "redazione"
-  },
-  {
-   "id": "mercatini-di-natale-in-piazzetta-2026-12-04",
-   "category": "mercato",
-   "title": "Mercatini di Natale in Piazzetta",
-   "start": "2026-12-04",
-   "end": "2026-12-18",
-   "town": "Capri",
-   "place": "Piazza Umberto I",
-   "sponda": "capri",
-   "url": "https://www.capri.com/en/e/christmas-new-years-eve-capri",
-   "sourceName": "Capri.com",
-   "source": "redazione"
-  },
   {
    "id": "marina-in-christmas-2026-12-19",
    "category": "famiglie",
