@@ -1,19 +1,6 @@
 {
- "updated": "2026-12-19T19:49:17.247Z",
+ "updated": "2026-12-20T04:55:02.526Z",
  "events": [
-  {
-   "id": "marina-in-christmas-2026-12-19",
-   "category": "famiglie",
-   "title": "Marina in Christmas",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "town": "Capri",
-   "place": "Marina Grande",
-   "sponda": "capri",
-   "url": "https://www.capri.com/en/e/christmas-new-years-eve-capri",
-   "sourceName": "Capri.com",
-   "source": "redazione"
-  },
   {
    "id": "mostra-antologica-felice-giordano-1880-1964-2026-12-19",
    "category": "cultura",
@@ -26,19 +13,6 @@
    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSS1PYUtGa2RaR1RvNHAxcVhsdkJBeEp6MjV5T2xGY2UyNW5zYWtUeUtiMlJ2aWRGdkhYbERwSkFMQW9DNkxENEw2MkpYeW5vc0F6c1p4YkRMZUctUFh5YVJIWTJHZEVDWjl6U3R2akdzaUxJOHBhYXFidEczazRmZjNpa1JGQlNMd0FQTjdrcGFwdHRELXhPR2lLbVVCS1pnMWFjdGI0VkNxZVhVQkhIeXd6MnVSeDNPMW10djJpSnE4RmVxRlR2bHZ5Z1EzUl9POFJCMUo3MFhqakJj?oc=5",
    "source": "notizie",
    "sourceName": "Capri Press"
-  },
-  {
-   "id": "villaggio-di-babbo-natale-2026-12-19",
-   "category": "famiglie",
-   "title": "Villaggio di Babbo Natale",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "town": "Anacapri",
-   "place": "Parco giochi Paradiso",
-   "sponda": "anacapri",
-   "url": "https://www.capri.com/en/e/christmas-new-years-eve-capri",
-   "sourceName": "Capri.com",
-   "source": "redazione"
   },
   {
    "id": "conversazioni-d-inverno-presenze-tiberiane-2026-12-20",
