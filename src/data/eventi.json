@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T05:33:23.292Z",
+ "updated": "2026-12-21T17:53:50.988Z",
  "events": [
   {
    "id": "mostra-antologica-felice-giordano-1880-1964-2026-12-19",
@@ -52,6 +52,19 @@
    "url": "https://www.capri.com/en/e/christmas-new-years-eve-capri",
    "sourceName": "Capri.com",
    "source": "redazione"
+  },
+  {
+   "id": "concerti-di-fine-anno-in-piazzetta-2026-12-27",
+   "category": "cultura",
+   "title": "Concerti di fine anno in piazzetta",
+   "start": "2026-12-27",
+   "end": "2026-12-31",
+   "town": "Capri",
+   "place": "Piazzetta",
+   "sponda": "capri",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOODZPN0xpV084bmxNekRxdHdpVWVXTEJ3cVZsUm9aU2Z4M2UtSEt4dWthN2FnTmxROEwydWZSTS1zczM1QlJBX1FRU2dKV3h4WnRZLU91N1pQU0NYSHZVTXkyN1QxVEpoMHFNa21Ma0RnZEFQcWZjeFFvd0FaNjdEcmVNaGhDX2ZLOFk0azNuZ0I2cmNTMG81VFpfeGFJNTF1bHRtZEtIeUZyWmRUaWRFRnBncVBPemxrRkkwajQzaFp5YnJMVUk5VWZ4R0VMODBRSWx4T1Rka9IBwwFBVV95cUxQN0FFaDBYWEJmNlRiRGtaN1VaSllKc045OXBLMW9vVl9QelpOWmotZUZ2djJib2FULTlrX21VTnZVSDV3NkpVd0JlWXMyOEN4RGk4WFpGaUZYeFNEbFRTX1NQX0I3ejZlakRTSWRwLTdEVzVlMXdHVUJjQXFwQmlkV0Y2SWl4S1lLVUtrM0pRV0s3alVqbUNNcm4xeTJYWjJDV3BCS3hlT2hEUjZ4elZ4NnFWZmFzQ1UzWS0xQUZ4V3JLMG8?oc=5",
+   "source": "notizie",
+   "sourceName": "Il Mattino"
   },
   {
    "id": "programma-grandi-eventi-di-fine-anno-2026-12-27",
