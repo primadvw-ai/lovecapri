@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T14:53:15.812Z",
+ "updated": "2026-12-26T20:06:59.142Z",
  "events": [
   {
    "id": "mostra-antologica-felice-giordano-1880-1964-2026-12-19",
@@ -78,6 +78,19 @@
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOODZPN0xpV084bmxNekRxdHdpVWVXTEJ3cVZsUm9aU2Z4M2UtSEt4dWthN2FnTmxROEwydWZSTS1zczM1QlJBX1FRU2dKV3h4WnRZLU91N1pQU0NYSHZVTXkyN1QxVEpoMHFNa21Ma0RnZEFQcWZjeFFvd0FaNjdEcmVNaGhDX2ZLOFk0azNuZ0I2cmNTMG81VFpfeGFJNTF1bHRtZEtIeUZyWmRUaWRFRnBncVBPemxrRkkwajQzaFp5YnJMVUk5VWZ4R0VMODBRSWx4T1Rka9IBwwFBVV95cUxQN0FFaDBYWEJmNlRiRGtaN1VaSllKc045OXBLMW9vVl9QelpOWmotZUZ2djJib2FULTlrX21VTnZVSDV3NkpVd0JlWXMyOEN4RGk4WFpGaUZYeFNEbFRTX1NQX0I3ejZlakRTSWRwLTdEVzVlMXdHVUJjQXFwQmlkV0Y2SWl4S1lLVUtrM0pRV0s3alVqbUNNcm4xeTJYWjJDV3BCS3hlT2hEUjZ4elZ4NnFWZmFzQ1UzWS0xQUZ4V3JLMG8?oc=5",
    "source": "notizie",
    "sourceName": "Il Mattino"
+  },
+  {
+   "id": "la-taverna-anema-e-core-riapre-per-le-feste-2026-12-27",
+   "category": "altro",
+   "title": "La Taverna Anema e Core riapre per le feste",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "town": "Capri",
+   "place": "Taverna Anema e Core",
+   "sponda": "capri",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNnNpSkxla3Zic0NKZnY2cW9HcHk3VVVDZHdwZnBlMjR1bDF4d3o3bzV4OV9USkM3YUJnSnJZVG1qYmJXaVJjMDVxZUROQ0UtRmw3X0J3TUNmX0xXRVh2M1VaT01jVHBpNl9HOVk2cVZrc0NyRmR6WDFMTTFCc1RkemNSOWZfQVN5X1JXQXA3dE8?oc=5",
+   "source": "notizie",
+   "sourceName": "Capri Press"
   },
   {
    "id": "presentazione-del-libro-l-isola-dei-tesori-di-vasco-fronzoni-2026-12-27",
