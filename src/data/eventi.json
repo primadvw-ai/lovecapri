@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T05:48:54.581Z",
+ "updated": "2026-12-26T14:53:15.812Z",
  "events": [
   {
    "id": "mostra-antologica-felice-giordano-1880-1964-2026-12-19",
@@ -26,6 +26,19 @@
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYkZXZWlhVlVEb3Y5ZmhRZ0FteUliLWc1RHpEY1ZIVWNJQ1N6aXFCTFdnOFkwLUVnd18wZkd3ZC1nVTlZMTZ0WnVBUmhDMVpaN21CeWkxemEzdDBNczdSZURlM0FpcVQtNDExX0YwcXM0eXVnMVBSOHNxOXZiOVBvZ2pXYmt4Y1liYk03TTNOZnFHdjd3V2VHdkE1MGNKa2kwYTBuckpDXzVVRVU?oc=5",
    "source": "notizie",
    "sourceName": "The Wom"
+  },
+  {
+   "id": "concerto-di-natale-2026-12-26",
+   "category": "cultura",
+   "title": "Concerto di Natale",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "town": "Capri",
+   "place": "Chiesa San Costanzo, ore 17:00",
+   "sponda": "capri",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMFZyTUk1OGJaUDBJcUt5cy16ZlVBTHRkOFpGdE42WU1rODdIZXQ3SkNocGg2VlN2RVRhV0NwbENYQVExY3FoY052dnF4RUh1dzJGTHNrNzNkWUw5REpiWmw0M3RIQWRYZU5kT280aDV4dWFqbjVNaWtacFVLQm5MMGFrT3p3b3Z5WVE4Nnd5Q05QOVREVlFQZl9uTVNaQ29jc2xFTm1CMWk?oc=5",
+   "source": "notizie",
+   "sourceName": "Capri Press"
   },
   {
    "id": "capri-hollywood-2026-2026-12-27",
