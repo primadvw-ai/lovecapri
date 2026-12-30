@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T16:30:51.621Z",
+ "updated": "2026-12-30T06:15:00.768Z",
  "events": [
   {
    "id": "mostra-antologica-felice-giordano-1880-1964-2026-12-19",
@@ -41,19 +41,6 @@
    "sourceName": "Capri Press"
   },
   {
-   "id": "anacapri-music-festival-2026-12-29",
-   "category": "cultura",
-   "title": "Anacapri Music Festival",
-   "start": "2026-12-29",
-   "end": "2026-12-29",
-   "town": "Anacapri",
-   "place": "Piazza Cerio",
-   "sponda": "anacapri",
-   "url": "https://www.capri.com/en/e/christmas-new-years-eve-capri",
-   "sourceName": "Capri.com",
-   "source": "redazione"
-  },
-  {
    "id": "capri-hollywood-appuntamento-con-simona-izzo-2026-12-30",
    "category": "altro",
    "title": "Capri, Hollywood: appuntamento con Simona Izzo",
@@ -91,6 +78,19 @@
    "url": "https://www.capri.com/en/e/christmas-new-years-eve-capri",
    "sourceName": "Capri.com",
    "source": "redazione"
+  },
+  {
+   "id": "capri-hollywood-mario-martone-premia-olivier-assayas-2027-01-01",
+   "category": "altro",
+   "title": "Capri Hollywood: Mario Martone premia Olivier Assayas",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "town": "Capri",
+   "place": "",
+   "sponda": "capri",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZnpDLW93RDZ1eVhqLTNZbnBfWVFwMDk4ZXgxVkdLelRBUW04UkFfU3RvbmEzT05XeDNuYzk2djB4RWhGTkFwak5kMk9WYzg3WFRHdGNGekJ5NURRQ29BcmRZWldtdjFqRDJiaHdRVG84N1hNSm02OUNSclY1SzBkN05RYm13eHpaalRHUzRCbGF5V3VVcjJqVmwzN1paX293VDlvWUJYT09kSGs?oc=5",
+   "source": "notizie",
+   "sourceName": "The Wom"
   },
   {
    "id": "tombolata-della-befana-2027-01-06",
