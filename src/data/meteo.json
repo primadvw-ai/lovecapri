@@ -1,31 +1,31 @@
 {
- "updated": "2026-12-31T06:13:36.862Z",
+ "updated": "2026-12-31T11:03:14.659Z",
  "points": [
   {
    "id": "capri",
    "name": "Capri",
    "lat": 40.5507,
    "lon": 14.2426,
-   "temp": 14.4,
-   "code": 80,
-   "wind": 25.7,
-   "gust": 37.4,
-   "dir": 214,
-   "dirName": "SO",
-   "time": "2026-12-31T07:00"
+   "temp": 14.9,
+   "code": 2,
+   "wind": 29.4,
+   "gust": 47.2,
+   "dir": 202,
+   "dirName": "S",
+   "time": "2026-12-31T12:00"
   },
   {
    "id": "anacapri",
    "name": "Anacapri",
    "lat": 40.556,
    "lon": 14.214,
-   "temp": 13.8,
-   "code": 80,
-   "wind": 25.7,
-   "gust": 37.4,
-   "dir": 214,
-   "dirName": "SO",
-   "time": "2026-12-31T07:00"
+   "temp": 14.3,
+   "code": 2,
+   "wind": 29.4,
+   "gust": 47.2,
+   "dir": 202,
+   "dirName": "S",
+   "time": "2026-12-31T12:00"
   }
  ]
 }
