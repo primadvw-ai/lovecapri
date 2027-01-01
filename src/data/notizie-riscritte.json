@@ -1442,6 +1442,26 @@
    "day": "2026-12-31",
    "skipped": true,
    "reason": "scarna"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQMHU2MUhFUmpoczZMeFlRUzU4Q2wyNjh2ZWZGQm5xS1lyTE92LThNQVZlNnFRcGFWaTNlcUQ0Uzhkc0NCQmktdThfOWJ5VTdLQTVVYWtNc0RySkE4TEFBSmVYdmhFNnNYeGZCT25Td0VfclVYYWhHZGVqR05uQ2ZxQUxZeUp6QXl4dlRtY0toQ2taTHJqZnlLcU9nQW9sSEZpREl5OVFXMnU3RHVHT3Q0Wk1FZHFqVE55Z3VGeE5mYXJyZ1JQSEtCaHRsSzB1MkFDOUV5RFZFVGNvLXF4OHpCekxBcmJXendteXlUQnU5QXd3azVfNl9DRG1kQ2FVZ9IBgwJBVV95cUxQbnlVSW1xU1JnYW1JX3hBWnhSQmtUX1B3R2lPZDZPTnpjT2VsbEpzb3BNWVpGaWw1R2p1bU80TGs3U0hIcWJCbWlTX2pxZVJQaFZwVFgxYWVtQjlTMXpRQjAwWDZrb0RuYk84UDA5TUM1NWM5R1hHalpNOFZ4MjRzUnJaLWE1Rmt1TWVVVlJwdkgxSEc4QUQzWGNrQXpZdG9JZ0dHMnlMeGxhcE44V0RhVzktdlNodHAweUZfdlNkMmhMTnNQQWNKSDVfdlJBdXdRQzVyRnZBdy1oUF95Q1pkLXJuelM3aXpXUnpyc1V6MHQwRzBBaGZ2TjJBZHVtZ2YyR1F3?oc=5",
+   "title": "Capodanno a Ischia e Capri, aliscafi fermi per il vento. Rallentano i traghetti",
+   "day": "2027-01-01",
+   "skipped": true,
+   "reason": "scartata"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNFR0QnZiNm1Ha3otNEs2a1NINE9XempQT3JNRjZpVG9wcENRN0lSNk9RM1lRNW5ZNEdVVW03TWFSaHpJSlJ2YWEtQ2lXeXBQQkdEb01QckM1WHIwUGtoWXJrQ1d4aTREZ2ZCc1hzT05CYmtseEpOVjJZbjF2bDR5b3RoMEV0TmhzTVVFZkxVQXE1Wk1PbkJGU1lGcUVOZw?oc=5",
+   "title": "Pecoraro Scanio: Italia in ritardo su obiettivo 30% aree protette (Video)",
+   "day": "2027-01-01",
+   "skipped": true,
+   "reason": "scartata"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOMDdZeXZlU25XQXlpOERxQU5XSDZwdFpQSldhSXlrRGU5aTY3Z1NVX0pZSi1mRjR4MXByVHNSRVN0VHd2dlJ3V2lZQjJCSWtVd1FJeGpPaVdpbzRrT0RyS0FhRmJfZTliSUVGMVJFa1pDdm5LMDRPcnlZeGtteWJEQ2R1Uk15UXN0T3lLcTI1dmtXTmVILUR0UFZRbThobC12TlphaC1YbWk2X21EZmZyck9SanRQXzhycnQ4VlFESGxNd1A1OXk2c3lPN3J4VF9hVmk3dXh2bVlJRFhJb3JqYXd6ZFJJa0VueVhaaNIB6AFBVV95cUxPR3hRSVV0Z2FJVmE3NEY0QXpWY2I0U1NLeTdrbkN6RWNudTNLVWNWXy1NZmRKeTdkVkxpX0tuWjlRdlV3OEVCUjl4YzZXbXNicGFUekdSaTBzamZJako4NVFiRjBlWS1nSXJhNGVTdzAzaWo1R0RkcEJvQnBLRlFiaGF1VVZFcnAyeGNZUFVJbk45YmE4LXVPazZSakd2aEtwWFFGZXMtS190WEdrX2JYOHNVZjRaR2xTLXJVN2IwVHltSXVzSXVZZE5GMFZWVjZHR3NoRXdIQlJLZ1RqTVM0YjNJUmlPejlh?oc=5",
+   "title": "Capri Hollywood, Simona Izzo e Ricky Tognazzi: «Dopo ventitré baci sul set siamo diventati inseparabili»",
+   "day": "2027-01-01",
+   "slug": "izzo-e-tognazzi-a-capri-hollywood-un-legame-nato-tra-i-baci-sul-set"
   }
  ],
  "events": [
@@ -1455,28 +1475,6 @@
    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSS1PYUtGa2RaR1RvNHAxcVhsdkJBeEp6MjV5T2xGY2UyNW5zYWtUeUtiMlJ2aWRGdkhYbERwSkFMQW9DNkxENEw2MkpYeW5vc0F6c1p4YkRMZUctUFh5YVJIWTJHZEVDWjl6U3R2akdzaUxJOHBhYXFidEczazRmZjNpa1JGQlNMd0FQTjdrcGFwdHRELXhPR2lLbVVCS1pnMWFjdGI0VkNxZVhVQkhIeXd6MnVSeDNPMW10djJpSnE4RmVxRlR2bHZ5Z1EzUl9POFJCMUo3MFhqakJj?oc=5",
    "source": "notizie",
    "sourceName": "Capri Press"
-  },
-  {
-   "title": "Programma Grandi Eventi di fine anno",
-   "start": "2026-12-27",
-   "end": "2026-12-31",
-   "town": "Capri",
-   "place": "",
-   "sponda": "capri",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRC1zUFdEQ0FGSUg0ZWFSejBuSEVDNWFvOFBoMUtGbTc5M0YydVJadnlwVXdQZGx0alU1NEMxbFRaWm5kdi05RWZYOXNEeUdZR2RiRjFVZnphYnFMbkxrM3NNZnhjSXZ4aWwwYnlXMS1KeS1PQ1JnQ19aUlNyMVMta3pPaUhkOUZoUjlZWFBtX0RpZUtCRUUtN042TThxRVZSU1hpeVd0dDJkZG8tUGlqNDV3?oc=5",
-   "source": "notizie",
-   "sourceName": "Capri Press"
-  },
-  {
-   "title": "Concerti di fine anno in piazzetta",
-   "start": "2026-12-27",
-   "end": "2026-12-31",
-   "town": "Capri",
-   "place": "Piazzetta",
-   "sponda": "capri",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOODZPN0xpV084bmxNekRxdHdpVWVXTEJ3cVZsUm9aU2Z4M2UtSEt4dWthN2FnTmxROEwydWZSTS1zczM1QlJBX1FRU2dKV3h4WnRZLU91N1pQU0NYSHZVTXkyN1QxVEpoMHFNa21Ma0RnZEFQcWZjeFFvd0FaNjdEcmVNaGhDX2ZLOFk0azNuZ0I2cmNTMG81VFpfeGFJNTF1bHRtZEtIeUZyWmRUaWRFRnBncVBPemxrRkkwajQzaFp5YnJMVUk5VWZ4R0VMODBRSWx4T1Rka9IBwwFBVV95cUxQN0FFaDBYWEJmNlRiRGtaN1VaSllKc045OXBLMW9vVl9QelpOWmotZUZ2djJib2FULTlrX21VTnZVSDV3NkpVd0JlWXMyOEN4RGk4WFpGaUZYeFNEbFRTX1NQX0I3ejZlakRTSWRwLTdEVzVlMXdHVUJjQXFwQmlkV0Y2SWl4S1lLVUtrM0pRV0s3alVqbUNNcm4xeTJYWjJDV3BCS3hlT2hEUjZ4elZ4NnFWZmFzQ1UzWS0xQUZ4V3JLMG8?oc=5",
-   "source": "notizie",
-   "sourceName": "Il Mattino"
   },
   {
    "title": "Brindisi di Capodanno in Piazzetta",
@@ -1510,17 +1508,6 @@
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5OSU9nc1M1OUEtVzk2bnp5OEV3U0U3OTBxc2ZVd2JJQnhMSWEtN0xXY1VfUXRCb1J3akZra0ZjQy1fVDJxendBNkV1TFh5U0hqVDZ5OTBjQkhxNDlEZ3MwY1RB?oc=5",
    "source": "notizie",
    "sourceName": "Isola di Capri Portal"
-  },
-  {
-   "title": "Veglione di Capodanno in Piazzetta",
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "town": "Capri",
-   "place": "Piazzetta",
-   "sponda": "capri",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNc21QT2ZnZGtBb09ZSnVhVUxyeHcyb1JlZWhPZlZFaS13ZjdLMjBqM09yS0ZhUE1EMXF3QWVyTjZ3THlTdkxIV2xhb0dUamY2SndOR3JRUTc0SXo2SFdxV0hRczNaWVRDQjZMQl9laFpKdjlhTDJaaXNQR3RrVWNWbU5oV2R1UQ?oc=5",
-   "source": "notizie",
-   "sourceName": "Capri Press"
   }
  ],
  "evSeen": [
@@ -1804,6 +1791,9 @@
   "https://news.google.com/rss/articles/CBMihgFBVV95cUxNc21QT2ZnZGtBb09ZSnVhVUxyeHcyb1JlZWhPZlZFaS13ZjdLMjBqM09yS0ZhUE1EMXF3QWVyTjZ3THlTdkxIV2xhb0dUamY2SndOR3JRUTc0SXo2SFdxV0hRczNaWVRDQjZMQl9laFpKdjlhTDJaaXNQR3RrVWNWbU5oV2R1UQ?oc=5",
   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdTJfb0ttQ21uamVUMWpVTzh6R0Zmd0RCREdwOTlaQUNNQmdSM0dBQm9Ha3k1OGlkZkZ5VEZ1TjBoZTBVZkNvYTROWF9qdVlaOWwxOWJYUUFzeXp3N0JIYTVEOUJHNGp6WldlQVhtRVNMLWFNRWZieHptdFYtV3MxRnhvZUtEa0dfd3RtRWtSLW9JeXdEMEcxLXBqVW51aXJpWGhmNGV3RURlb1FnN0I3c1NmY0gtb3NLZXB3?oc=5",
   "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xOXRwMm9kTXpnM2drSFpIblNDSjQwUTdjNXBDeWxGSzR2UHdLNHp2Y0ZnTFpzZEd5cUdxRmRoUWUzLXU0R0t0OWIyM0JtWlRvYUE4dmNwbjhiY0xlcGhYeXNibmdvdVVLeGdjaA?oc=5",
-  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XaXR3WHY3RzAxbTFRbk0ydHlET3hINmFQXzl0SnI3SUZDSDFiY3lWeklOSzhNa1ctZzJybVdNbHh1YWF0U2drcEpsc3hYYmUwRzV3MV9Zem9VbjDSAWBBVV95cUxQck1FWUhyQzJ0MGpDdWM4TUhGWHZLcXNNVklUT0VUSzJJZC1kTk0ycXl6Z3dYME9naU9IRTVmdW1hV05IbjROWjNfOUVCRnFwVXNoTURzeFg4WkdsZVpqbjQ?oc=5"
+  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XaXR3WHY3RzAxbTFRbk0ydHlET3hINmFQXzl0SnI3SUZDSDFiY3lWeklOSzhNa1ctZzJybVdNbHh1YWF0U2drcEpsc3hYYmUwRzV3MV9Zem9VbjDSAWBBVV95cUxQck1FWUhyQzJ0MGpDdWM4TUhGWHZLcXNNVklUT0VUSzJJZC1kTk0ycXl6Z3dYME9naU9IRTVmdW1hV05IbjROWjNfOUVCRnFwVXNoTURzeFg4WkdsZVpqbjQ?oc=5",
+  "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQMHU2MUhFUmpoczZMeFlRUzU4Q2wyNjh2ZWZGQm5xS1lyTE92LThNQVZlNnFRcGFWaTNlcUQ0Uzhkc0NCQmktdThfOWJ5VTdLQTVVYWtNc0RySkE4TEFBSmVYdmhFNnNYeGZCT25Td0VfclVYYWhHZGVqR05uQ2ZxQUxZeUp6QXl4dlRtY0toQ2taTHJqZnlLcU9nQW9sSEZpREl5OVFXMnU3RHVHT3Q0Wk1FZHFqVE55Z3VGeE5mYXJyZ1JQSEtCaHRsSzB1MkFDOUV5RFZFVGNvLXF4OHpCekxBcmJXendteXlUQnU5QXd3azVfNl9DRG1kQ2FVZ9IBgwJBVV95cUxQbnlVSW1xU1JnYW1JX3hBWnhSQmtUX1B3R2lPZDZPTnpjT2VsbEpzb3BNWVpGaWw1R2p1bU80TGs3U0hIcWJCbWlTX2pxZVJQaFZwVFgxYWVtQjlTMXpRQjAwWDZrb0RuYk84UDA5TUM1NWM5R1hHalpNOFZ4MjRzUnJaLWE1Rmt1TWVVVlJwdkgxSEc4QUQzWGNrQXpZdG9JZ0dHMnlMeGxhcE44V0RhVzktdlNodHAweUZfdlNkMmhMTnNQQWNKSDVfdlJBdXdRQzVyRnZBdy1oUF95Q1pkLXJuelM3aXpXUnpyc1V6MHQwRzBBaGZ2TjJBZHVtZ2YyR1F3?oc=5",
+  "https://news.google.com/rss/articles/CBMingFBVV95cUxQNFR0QnZiNm1Ha3otNEs2a1NINE9XempQT3JNRjZpVG9wcENRN0lSNk9RM1lRNW5ZNEdVVW03TWFSaHpJSlJ2YWEtQ2lXeXBQQkdEb01QckM1WHIwUGtoWXJrQ1d4aTREZ2ZCc1hzT05CYmtseEpOVjJZbjF2bDR5b3RoMEV0TmhzTVVFZkxVQXE1Wk1PbkJGU1lGcUVOZw?oc=5",
+  "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOMDdZeXZlU25XQXlpOERxQU5XSDZwdFpQSldhSXlrRGU5aTY3Z1NVX0pZSi1mRjR4MXByVHNSRVN0VHd2dlJ3V2lZQjJCSWtVd1FJeGpPaVdpbzRrT0RyS0FhRmJfZTliSUVGMVJFa1pDdm5LMDRPcnlZeGtteWJEQ2R1Uk15UXN0T3lLcTI1dmtXTmVILUR0UFZRbThobC12TlphaC1YbWk2X21EZmZyck9SanRQXzhycnQ4VlFESGxNd1A1OXk2c3lPN3J4VF9hVmk3dXh2bVlJRFhJb3JqYXd6ZFJJa0VueVhaaNIB6AFBVV95cUxPR3hRSVV0Z2FJVmE3NEY0QXpWY2I0U1NLeTdrbkN6RWNudTNLVWNWXy1NZmRKeTdkVkxpX0tuWjlRdlV3OEVCUjl4YzZXbXNicGFUekdSaTBzamZJako4NVFiRjBlWS1nSXJhNGVTdzAzaWo1R0RkcEJvQnBLRlFiaGF1VVZFcnAyeGNZUFVJbk45YmE4LXVPazZSakd2aEtwWFFGZXMtS190WEdrX2JYOHNVZjRaR2xTLXJVN2IwVHltSXVzSXVZZE5GMFZWVjZHR3NoRXdIQlJLZ1RqTVM0YjNJUmlPejlh?oc=5"
  ]
 }
